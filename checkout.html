@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout - COFWAF - Soil to Soul</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+      background-color: #f0e9b8;
+      font-family: 'Arial', sans-serif;
+    }
+    nav a {
+      margin-right: 1rem;
+      color: white;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body class="text-[#0a2e1a]">
+
+  <!-- Header -->
+  <header class="bg-[#e39a1a] p-4 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center sm:justify-between">
+      <div class="flex items-center space-x-4">
+        <img src="cofwaf-logo.jpeg" alt="COFWAF Logo" class="h-16 w-auto" />
+        <h1 class="text-3xl font-bold">COFWAF - Soil to Soul</h1>
+      </div>
+      <nav class="mt-4 sm:mt-0">
+        <a href="index.html">Home</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="mission.html">Mission & Vision</a>
+        <a href="checkout.html" class="ml-4 px-3 py-1 bg-white text-[#e39a1a] rounded-full shadow-md hover:bg-gray-100 transition">
+          🛒 Checkout
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Checkout Section -->
+  <main class="max-w-3xl mx-auto p-8 mt-10 bg-white rounded-lg shadow-xl text-center">
+    <h2 class="text-3xl font-bold text-[#d2691e] mb-6">Checkout</h2>
+    <p class="mb-6 text-lg text-gray-700">
+      You are about to purchase <strong>COFWAF Products</strong>. Please proceed to secure payment below.
+    </p>
+
+    <!-- 🔽 Razorpay Payment Button -->
+    <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_RMbMMvdVRkoszE" async> </script> </form>
+
+    <p class="mt-6 text-sm text-gray-500">Payments are 100% secure and processed via Razorpay.</p>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#e39a1a] text-white text-center p-4 mt-12">
+    &copy; 2025 COFWAF. Made with ❤️ from Soil to Soul.
+  </footer>
+
+</body>
+</html>
